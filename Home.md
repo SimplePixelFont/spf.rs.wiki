@@ -1,6 +1,6 @@
-# Home
+# Welcome to the spf.rs wiki!
 
-Welcome to the spf.rs wiki!
+"The Rust parser for simple yet expressive pixel fonts!"
 
 # Synoposis
 
@@ -9,3 +9,6 @@ spf.rs is a parser library built in Rust for the [SimplePixelFont file specifica
 # Guides
 
 The following lists documents which you can read to learn about certain topics in regards to spf.rs.
+
+[Installing spf.rs](https://github.com/SimplePixelFont/spf.rs/wiki/Installing-spf.rs) - Guide for installing `spf.rs` crate and dynamic FFI library.  
+[C Usage](https://github.com/SimplePixelFont/spf.rs/wiki/C-Usage) - Guide for using `spf.rs` as an FFI library in C.
